@@ -1,0 +1,18 @@
+{
+  "name": "ohimo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "OHIMO - Multi-agent company project",
+  "type": "module",
+  "scripts": {
+    "dev": "echo \"TODO: configure dev server\"",
+    "build": "echo \"TODO: configure build\"",
+    "start": "echo \"TODO: configure start\"",
+    "test": "echo \"TODO: configure tests\"",
+    "lint": "echo \"TODO: configure linter\"",
+    "typecheck": "echo \"TODO: configure typecheck\""
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
